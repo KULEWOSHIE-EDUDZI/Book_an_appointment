@@ -2,7 +2,7 @@ CREATE DATABASE "joomla_appointments;
 USE "joomla_appointments;
 
 
-CREATE TABLE contact_messages (
+CREATE TABLE appointments (
     id INT AUTO_INCREMENT PRIMARY KEY,
     name VARCHAR(100) NOT NULL,
     email VARCHAR(150) NOT NULL,
@@ -10,3 +10,4 @@ CREATE TABLE contact_messages (
     service VARCHAR(100) NOT NULL,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+
