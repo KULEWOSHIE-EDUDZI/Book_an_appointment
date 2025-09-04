@@ -1,0 +1,16 @@
+<!-- Right Side: Booking Form -->
+<div style="flex: 1; min-width: 300px; padding: 40px; background-color: #ccc;">
+<h2 style="font-size: 1.8rem; color: #333; margin-bottom: 30px;">Reserve your service appointment</h2>
+<form id="Booking" style="display: flex; flex-direction: column; gap: 20px;" action="http://localhost/joomla/submit.php" method="post"><input style="padding: 12px; font-size: 1rem; border: 1px solid #ccc; border-radius: 6px;" name="name" required="" type="text" placeholder="Name" /> <input style="padding: 12px; font-size: 1rem; border: 1px solid #ccc; border-radius: 6px;" name="email" required="" type="email" placeholder="Email" /> <input style="padding: 12px; font-size: 1rem; border: 1px solid #ccc; border-radius: 6px;" name="phone" required="" type="tel" placeholder="Phone" /><select style="padding: 12px; font-size: 1rem; border: 1px solid #ccc; border-radius: 6px;" name="service" required="">
+<option value="">Select service</option>
+<option>Oil Change</option>
+<option>Brake Repair</option>
+<option>Engine Diagnostics</option>
+<option>Battery Replacement</option>
+<option>Exhaust System Repair</option>
+<option>Tire Services</option>
+</select><button style="background-color: #ff6b00; color: white; border: none; padding: 14px; font-size: 1rem; border-radius: 8px; cursor: pointer;" type="submit">Book an appointment</button></form><!-- Response message -->
+<p id="response" style="display: none; font-size: 1.1rem; margin-top: 15px; color: green;"> </p>
+<div style="margin-top: 30px; text-align: right;"><span style="font-size: 0.9rem; color: #666;">🧩 More Templates</span></div>
+</div>
+</div>
